@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Transactions - Choice Bank</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="bg-gray-100 p-8">
+  <h1 class="text-2xl font-bold text-green-700 mb-6">Transaction Comments</h1>
+
+  <form method="POST" class="bg-white p-4 rounded shadow mb-6">
+    <label class="block mb-2 text-sm text-gray-700">Leave a comment:</label>
+    <textarea name="comment" rows="3" class="w-full p-2 border border-gray-300 rounded" required></textarea>
+    <button type="submit" class="mt-2 px-4 py-2 bg-green-600 text-white rounded hover:bg-green-700">Submit</button>
+  </form>
+
+  <div class="bg-white p-4 rounded shadow">
+    <h2 class="text-lg font-semibold text-gray-700 mb-2">All Comments</h2>
+    <ul class="space-y-2 text-sm">
+      {% for user, comment in notes %}
+      <li class="border-b pb-2">
+        <strong>{{ user }}:</strong> {{ comment | safe }}
+      </li>
+      {% endfor %}
+    </ul>
+  </div>
+
+  <div class="mt-4">
+    <a href="/dashboard" class="text-green-500 hover:underline">← Back to Dashboard</a>
+  </div>
+</body>
+</html>

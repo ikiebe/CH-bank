@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Upload File - Choice Bank</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="bg-gray-100 p-6">
+  <div class="max-w-lg mx-auto bg-white shadow p-6 rounded">
+    <h1 class="text-xl font-bold text-blue-600 mb-4">Upload File</h1>
+
+    <form method="POST" enctype="multipart/form-data">
+      <input type="file" name="file" class="block w-full mb-4">
+      <button type="submit" class="bg-blue-600 text-white px-4 py-2 rounded hover:bg-blue-700">Upload</button>
+    </form>
+
+    <p class="mt-4 text-sm text-gray-600">⚠️ Insecure: No file type validation.</p>
+    <a href="/dashboard" class="text-blue-500 hover:underline mt-2 inline-block">← Back to Dashboard</a>
+  </div>
+</body>
+</html>

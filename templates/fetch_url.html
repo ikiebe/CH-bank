@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Fetch URL - Choice Bank</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="bg-gray-100 p-6">
+  <div class="max-w-xl mx-auto bg-white p-6 rounded shadow">
+    <h1 class="text-xl font-bold text-blue-700 mb-4">Server-side URL Fetch</h1>
+
+    <form method="POST" class="mb-4">
+      <input type="text" name="url" placeholder="http://example.com" class="w-full p-2 border border-gray-300 rounded mb-2">
+      <button type="submit" class="bg-blue-600 text-white px-4 py-2 rounded hover:bg-blue-700">Fetch</button>
+    </form>
+
+    <div class="text-sm text-gray-600">
+      <h2 class="font-semibold mb-1">Response:</h2>
+      <pre class="bg-gray-100 p-2 rounded overflow-auto h-48">{{ content }}</pre>
+    </div>
+
+    <a href="/dashboard" class="text-blue-500 hover:underline inline-block mt-4">← Back to Dashboard</a>
+  </div>
+</body>
+</html>

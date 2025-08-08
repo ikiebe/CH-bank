@@ -1,0 +1,11 @@
+Feature	Page/Route	Description	OWASP Vulnerability
+🔐 User Login	/login	Users sign into their account	SQL Injection, Auth Failures
+👤 User Register	/register	Create an account	Weak password policy, No CAPTCHA
+🏠 Dashboard	/dashboard	Displays balance, activity	Broken Access Control (force login bypass)
+💸 Transfer Funds	/transfer	Send money to other users	Insecure Design, CSRF, Broken Access Control
+🧾 Transaction History	/transactions	List of past transfers	Stored XSS, No Logging
+⚙️ Settings	/settings	Change password or info	Cryptographic Failures, IDOR
+🛠️ Admin Panel	/admin	View all users and activity	Broken Access Control, Security Misconfig
+🌐 Webhook/Fetcher	/fetch-url	Internal URL fetch tool (for test payments, etc.)	SSRF
+📤 Upload Receipt	/upload-proof	Upload transfer proof	Integrity Failures, XSS
+📊 Stats Page	/stats	Shows analytics	Outdated Components (Chart libs)
